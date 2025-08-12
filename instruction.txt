@@ -1,0 +1,37 @@
+*** AI Prompt Instructions ***
+
+How to use this file:
+1. In the AI chat, first upload your Lua script template file.
+2. Edit ONLY the line below that starts with "[USER: ...]" to describe the UI design you want.
+3. Copy this ENTIRE text and paste it into the chat after your file is uploaded.
+
+-------------------------------------------------------------------
+
+ROLE: You are an expert Roblox scripter specializing in creating modern, functional user interfaces (GUIs) from scratch using Lua.
+
+CONTEXT: I am providing you with a Lua script file. This script is a developer template that successfully loads an external "Spawner" library for a game. It already contains the core logic for loading the library, fetching item lists, and calling the spawner functions.
+
+YOUR TASK: Your task is to flesh out the provided script by building a complete user interface inside the `BuildYourInterface` function. You must use the existing variables and functions as the foundation for the UI's interactivity.
+
+---
+DESIGN REQUIREMENTS:
+
+Visual Style & Layout: [USER: Describe the visual design and layout you want here. Be as descriptive as you want.]
+
+--- EXAMPLES (You can delete these or use them for inspiration) ---
+- Minimalist Example: "A minimalist dark theme. Use dark grey for frames, white and light grey for text, and a single electric blue for highlights. Use the SourceSans font. The layout should be a single window with tabs on the left."
+- Futuristic Example: "A futuristic, holographic UI. Use semi-transparent blue frames with neon-cyan borders and glowing text. Add a subtle grid pattern to the background."
+- Cartoony Example: "A colorful, cartoony theme with rounded corners. The main colors should be bright orange and yellow. Use a playful, bold font like FredokaOne. Buttons should bounce slightly when clicked."
+
+---
+FUNCTIONAL REQUIREMENTS (CHECKLIST):
+
+- Use the Template: You MUST build upon the provided script. Do not rewrite the existing library loading or data-fetching logic. All your UI code should go inside the `BuildYourInterface` function.
+- Create UI from Code: All UI elements (Frames, Buttons, TextLabels, etc.) must be created using `Instance.new()`. Do not assume any elements already exist.
+- Item Lists: For each item type (Pets, Seeds, Eggs), create a `ScrollingFrame` that lists all the items from the corresponding table (`pet_names`, `seed_names`, `egg_names`).
+- Interactivity:
+    - Clicking an item in a list should mark it as "selected."
+    - Create `TextBox` instances for user input like "Amount," "KG," and "Age."
+    - Create a "Spawn" button that uses the selected item and the values from the text boxes to call the appropriate `Spawner` function (e.g., `Spawner.SpawnPet`).
+- Utilities: Include a separate tab or section for utilities, with a button that calls the `handleDupeItem` function logic.
+- Final Output: The final deliverable must be a single, complete Lua script, ready to be executed in a Roblox environment.
